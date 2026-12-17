@@ -10,7 +10,6 @@
 > 4. Sustituye las imágenes de `capturas/` por las tuyas, **con el mismo nombre**.
 > 5. Todo lo que va entre [corchetes] es un hueco: cámbialo por lo tuyo. Al terminar, borra este aviso.
 
-[Una o dos líneas: qué hay en esta carpeta y cómo se prueba.]
 
 ## Capturas
 
@@ -24,13 +23,13 @@ El error es ReferenceError: crearBebida is not defined.  Esto ocurre porque la f
 
 <img src="capturas/b-especial.png" alt="La carta con mi bebida especial y mi extra, y un pedido con ellas" width="600">
 
-[La carta y un pedido con tu bebida especial, una de ellas con tu extra. ¿Cuánto cuesta tu bebida y por qué? ¿Cuánto cuesta con tu extra?]
+En esta captura se ve mi bebida "Especial Carlos", que cuesta 1,60 € porque mi nombre tiene seis letras. Mediante el patrón Decorador añado extra de caramelo por 0,30 €, obteniendo un precio final de 1,90 €.
 
 ### c) Ejercicio 3: el pedido avisa
 
 <img src="capturas/c-firma.png" alt="El pedido después de quitar una bebida, con mi firma y el registro" width="600">
 
-[El pedido después de quitar una bebida con su ×. ¿Qué observadores se han enterado y qué ha cambiado cada uno?]
+En esta captura se muestra cómo, al eliminar una bebida del pedido, se actualizan automáticamente la lista, el precio total, el contador, el registro de avisos y mi firma gracias al patrón Observador.
 
 ## Uso de IA
 
